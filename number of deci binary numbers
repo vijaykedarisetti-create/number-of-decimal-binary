@@ -1,0 +1,6 @@
+class Solution:
+    def minPartitions(self, n: str) -> int:
+        # Each deci-binary number has digits 0 or 1 only.
+        # To get digit d at some position, we need at least d such numbers,
+        # so the answer is simply the maximum digit in n.
+        return max(map(int, n))
